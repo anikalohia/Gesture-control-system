@@ -1,0 +1,6 @@
+{
+    "sensitivity": 1.5,
+    "pinch_threshold": 30,
+    "scroll_speed": 3,
+    "toggle_hotkey": "alt+g"
+}
